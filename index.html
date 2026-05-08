@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="clinton">
+    <meta name="description" content="basic SAAS landing">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feature Manager</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <header>
+        <span class="header-heading">Feature Manager</span>
+
+        <section class="header-navigation">
+            <a href="#home" class="header-link">Home</a>
+            <a href="#features" class="header-link">Features</a>
+
+            <div class="dashboard">
+                <p class="dashboard-toggle">Dashboard ▾</p>
+
+                <div class="dashboard-dropdown">
+                    <a href="" class="dashboard-dropdown-link">Overview</a>
+                    <a href="" class="dashboard-dropdown-link">Activity</a>
+                    <a href="" class="dashboard-dropdown-link">Projects</a>
+                </div>
+            </div>
+
+        </section>
+
+    </header>
+
+    <main>
+        <article class="hero">
+            <section class="hero-intro">
+                <h1 class="hero-heading">Manage Your Product Features Smarter</h1>
+
+                <p>Leading digital feature managing agency</p>
+
+                <a href="#features" class="hero-features-link">Get Started</a>
+            </section>
+
+            <figure class="hero-figure">
+                <img src="JS image placeholder.png" alt="Hero image" class="hero-image" loading="eager">
+            </figure>   
+        </article>
+
+
+
+        <article class="features" id="features">
+            <h2 class="features-heading">Features</h2>
+
+            <section class="features-navigation">
+                <input type="text" placeholder="Search features..." id="searchFeaturesInput" class="features-navigation-input">
+
+                <section class="features-options">
+                    <button class="features-button" data-filter="all">All</button>
+                    <button class="features-button" data-filter="new">New</button>
+                    <button class="features-button" data-filter="popular">Popular</button>
+
+                    <select name="" id="featuresSortOptions" class="features-sort-options">
+                        <option value="" selected disabled>Sort by</option>
+                        <option value="a-z"> A-Z</option>
+                        <option value="z-a">Z-A</option>
+                    </select>
+                </section>
+                
+                <button class="add-feature-button" id="addFeatureBtn">Add Feature</button>
+            </section>
+
+            <section class="features-container" id="featuresContainer">
+            </section>
+        </article>
+
+    </main>
+
+    <footer>
+        <a href="" class="footer-link">About</a>
+        <a href="" class="footer-link">Support</a>
+        <a href="" class="footer-link">Privacy Policy</a>
+        <a href="" class="footer-link">Terms of Service</a>
+    </footer>
+
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span id="closeModal">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <p id="modalDescription"></p>
+            <span id="modalStatus"></span>
+        </div>
+    </div>
+
+    <div id="addModal" class="modal">
+    <div class="modal-content">
+        <span id="closeAddModal">&times;</span>
+
+        <h2>Add Feature</h2>
+
+        <input type="text" id="featureTitle" placeholder="Feature title" class="add-modal-input">
+        <textarea id="featureDescription" placeholder="Description" class="add-modal-input"></textarea>
+
+        <select id="featureStatus" class="add-modal-input">
+            <option value="" selected disabled>Select status</option>
+            <option value="new">New</option>
+            <option value="popular">Popular</option>
+        </select>
+
+        <button id="submitFeature">Add Feature</button>
+
+        <p id="formError" style="color:red;"></p>
+    </div>
+</div>
+
+    <div id="notification" class="notification"></div>
+
+</body>
+<script src="index.js"></script>
+</html>
